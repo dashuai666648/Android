@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- 第1行：One,One、Two,One、Three,One、Four,One -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:spacing="8dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="One,One"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:background="#E0E0E0"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Two,One"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:background="#E0E0E0"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Three,One"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:background="#E0E0E0"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Four,One"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:background="#E0E0E0"/>
+    </LinearLayout>
+
+    <!-- 第2行：One,Two、Two,Two、Three,Two、Four,Two -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:spacing="8dp"
+        android:layout_marginTop="8dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="One,Two"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:background="#E0E0E0"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Two,Two"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:background="#E0E0E0"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Three,Two"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:background="#E0E0E0"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Four,Two"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:background="#E0E0E0"/>
+    </LinearLayout>
+
+    <!-- 第3行：One,Three、Two,Three、Three,Three、Four,Three -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:spacing="8dp"
+        android:layout_marginTop="8dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="One,Three"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:background="#E0E0E0"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Two,Three"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:background="#E0E0E0"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Three,Three"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:background="#E0E0E0"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Four,Three"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:background="#E0E0E0"/>
+    </LinearLayout>
+
+    <!-- 第4行：One,Four、Two,Four、Three,Four、Four,Four -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:spacing="8dp"
+        android:layout_marginTop="8dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="One,Four"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:background="#E0E0E0"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Two,Four"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:background="#E0E0E0"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Three,Four"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:background="#E0E0E0"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Four,Four"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:background="#E0E0E0"/>
+    </LinearLayout>
+
+</LinearLayout>
+
